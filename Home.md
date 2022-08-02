@@ -10,8 +10,9 @@ Welcome to the GoodPlaSSU wiki!
 |2022-04-06|[6주차 1차시 회의록](https://github.com/GoodPlaSSU/Docs/wiki/6%EC%A3%BC%EC%B0%A8-1%EC%B0%A8%EC%8B%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)|
 |2022-04-11|[6주차 2차시 회의록](https://github.com/GoodPlaSSU/Docs/wiki/6%EC%A3%BC%EC%B0%A8-2%EC%B0%A8%EC%8B%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)|
 |2022-04-13|[7주차 1차시 회의록](https://github.com/GoodPlaSSU/Docs/wiki/7%EC%A3%BC%EC%B0%A8-1%EC%B0%A8%EC%8B%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)|
-|2022-04-18|[7주차 2차시 회의록]()|
-|2022-05-02|[9주차 회의록](https://github.com/GoodPlaSSU/Docs/wiki/9%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)|
+|2022-04-18|[7주차 2차시 회의록](https://github.com/GoodPlaSSU/Docs/wiki/7%EC%A3%BC%EC%B0%A8-2%EC%B0%A8%EC%8B%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)|
+|2022-04-27|[9주차 1차시 회의록]()|
+|2022-05-02|[9주차 2차시 회의록](https://github.com/GoodPlaSSU/Docs/wiki/9%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)|
 | | |
 | | |
 | | |
