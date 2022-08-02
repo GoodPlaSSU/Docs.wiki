@@ -20,7 +20,7 @@ Welcome to the GoodPlaSSU wiki!
 |2022-05-18|[12주차 1차시 회의록](https://github.com/GoodPlaSSU/Docs/wiki/12%EC%A3%BC%EC%B0%A8-1%EC%B0%A8%EC%8B%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)|
 |2022-05-23|[12주차 2차시 회의록](https://github.com/GoodPlaSSU/Docs/wiki/12%EC%A3%BC%EC%B0%A8-2%EC%B0%A8%EC%8B%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)|
 |2022-05-25|[13주차 1차시 회의록](https://github.com/GoodPlaSSU/Docs/wiki/13%EC%A3%BC%EC%B0%A8-1%EC%B0%A8%EC%8B%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)|
-|||
+|2022-05-30|[13주차 2차시 회의록](https://github.com/GoodPlaSSU/Docs/wiki/13%EC%A3%BC%EC%B0%A8-2%EC%B0%A8%EC%8B%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)|
 |||
 |||
 
